@@ -3,51 +3,490 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>결제까기 (PayPeel) 개인정보처리방침 / Privacy Policy / プライバシーポリシー</title>
+  <title>결제까기 (PayPeel) by FireDuo — 100% Local Shopping Expense Tracker &amp; Privacy Policy</title>
+  <meta name="description" content="결제까기 (PayPeel) by FireDuo — 100% local browser shopping expense tracker &amp; privacy-first budgeting dashboard for Coupang, Naver Pay, Market Kurly, Amazon, Target, Walmart, Costco, and Instacart. Zero servers, zero tracking." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FFF4E6'/%3E%3Ccircle cx='18' cy='18' r='9' fill='%23F4C892' stroke='%236B4423' stroke-width='2.5'/%3E%3Ccircle cx='46' cy='18' r='9' fill='%23F4C892' stroke='%236B4423' stroke-width='2.5'/%3E%3Ccircle cx='32' cy='35' r='20' fill='%23FDE6C4' stroke='%236B4423' stroke-width='2.5'/%3E%3Ccircle cx='25' cy='32' r='2.5' fill='%233B2314'/%3E%3Ccircle cx='39' cy='32' r='2.5' fill='%233B2314'/%3E%3Cellipse cx='32' cy='39' rx='6.5' ry='4.5' fill='%23FFFDF8'/%3E%3Ccircle cx='32' cy='37.5' r='2' fill='%236B4423'/%3E%3Crect x='20' y='44' width='24' height='14' rx='3.5' fill='%234F46E5'/%3E%3Cpolygon points='38,44 44,44 44,50' fill='%23FEF3C7'/%3E%3C/svg%3E" />
   <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --surface-soft: #f6f4ef;
+      --border: #e7e2d9;
+      --border-slate: #e2e8f0;
+      --ink: #111827;
+      --ink-secondary: #475569;
+      --ink-muted: #64748b;
+      --indigo: #4f46e5;
+      --indigo-dark: #4338ca;
+      --indigo-soft: #eef2ff;
+      --indigo-border: #c7d2fe;
+      --amber: #d97706;
+      --amber-soft: #fffbeb;
+      --amber-border: #fde68a;
+      --emerald: #059669;
+      --emerald-soft: #ecfdf5;
+      --emerald-border: #a7f3d0;
+      --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 12px 32px rgba(15, 23, 42, 0.06);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Hiragino Sans", "Segoe UI", sans-serif;
-      background: #f8fafc;
-      color: #0f172a;
-      line-height: 1.7;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Hiragino Sans", "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(900px 420px at 85% -60px, rgba(254, 215, 170, 0.35), transparent 65%),
+        radial-gradient(760px 380px at 10% -40px, rgba(199, 210, 254, 0.3), transparent 65%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
       margin: 0;
-      padding: 36px 20px 80px;
+      padding: 0 0 80px;
+      -webkit-font-smoothing: antialiased;
     }
-    .container {
-      max-width: 820px;
+
+    a { color: var(--indigo); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Top Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 248, 245, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(231, 226, 217, 0.85);
+    }
+
+    .topbar-inner {
+      max-width: 1020px;
       margin: 0 auto;
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 16px;
-      padding: 36px 40px;
-      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
-    }
-    .lang-nav {
+      padding: 12px 20px;
       display: flex;
-      gap: 8px;
-      margin-bottom: 18px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
       flex-wrap: wrap;
     }
-    .lang-nav a {
-      font-size: 12.5px;
-      font-weight: 700;
-      color: #4f46e5;
-      background: #eef2ff;
-      border: 1px solid #c7d2fe;
-      padding: 4px 12px;
-      border-radius: 999px;
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
       text-decoration: none;
     }
-    h1 { font-size: 24px; margin: 0 0 8px; letter-spacing: -0.02em; }
-    h2 { font-size: 17px; margin: 26px 0 10px; padding-bottom: 6px; border-bottom: 1px solid #f1f5f9; }
-    p, li { font-size: 14.5px; color: #334155; }
-    ul { padding-left: 20px; }
-    code {
-      background: #f1f5f9;
-      padding: 2px 6px;
-      border-radius: 5px;
-      font-size: 13px;
+    .brand:hover { text-decoration: none; }
+
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #fff4e6 0%, #fde6c4 100%);
+      border: 1px solid #f3d2a4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 2px 6px rgba(107, 68, 35, 0.08);
     }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+    .brand-name {
+      font-size: 15.5px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .brand-by {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+    .nav-links a {
+      color: var(--ink-secondary);
+      transition: color 0.15s ease;
+    }
+    .nav-links a:hover {
+      color: var(--indigo);
+      text-decoration: none;
+    }
+
+    .lang-switcher {
+      display: inline-flex;
+      background: #efece6;
+      padding: 3px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      gap: 2px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn:hover { color: var(--ink); }
+    .lang-btn.active {
+      background: var(--surface);
+      color: var(--indigo);
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08);
+    }
+
+    /* Main Wrapper */
+    .page-wrap {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 32px 20px 0;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(145deg, #ffffff 0%, #fffbf5 100%);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 40px 42px;
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+      margin-bottom: 28px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      border: 1px solid var(--emerald-border);
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 13px;
+      margin-bottom: 16px;
+    }
+
+    .hero-eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+      display: inline-block;
+    }
+
+    .hero h1 {
+      font-size: 33px;
+      line-height: 1.25;
+      letter-spacing: -0.03em;
+      margin: 0 0 14px;
+      color: var(--ink);
+    }
+
+    .hero-sub {
+      font-size: 15.5px;
+      color: var(--ink-secondary);
+      margin: 0 0 24px;
+      max-width: 540px;
+    }
+
+    .store-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: linear-gradient(135deg, var(--indigo) 0%, #6366f1 100%);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(79, 70, 229, 0.25);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      text-decoration: none;
+    }
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(79, 70, 229, 0.34);
+      text-decoration: none;
+    }
+
+    .store-pill-soon {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--ink-secondary);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: 12px;
+    }
+
+    .soon-tag {
+      font-size: 10.5px;
+      font-weight: 700;
+      background: var(--amber-soft);
+      color: var(--amber);
+      border: 1px solid var(--amber-border);
+      padding: 2px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .retailer-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .retailer-strip-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      margin-right: 4px;
+    }
+
+    .retailer-chip {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px 9px;
+    }
+
+    /* Mascot Visual Card */
+    .mascot-stage {
+      background: linear-gradient(160deg, #fff5e8 0%, #eef2ff 100%);
+      border: 1px solid #ebe2d5;
+      border-radius: 22px;
+      padding: 20px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .mascot-svg {
+      width: 100%;
+      max-width: 245px;
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 10px 18px rgba(107, 68, 35, 0.1));
+    }
+
+    .mascot-caption {
+      margin-top: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(203, 213, 225, 0.8);
+      border-radius: 12px;
+      padding: 7px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #334155;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+
+    .mascot-caption .peel-arrow {
+      color: var(--indigo);
+      font-weight: 800;
+    }
+
+    /* Section Headers */
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 40px 0 18px;
+      flex-wrap: wrap;
+    }
+    .section-kicker {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--indigo);
+      margin-bottom: 4px;
+    }
+    .section-title {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 0;
+      color: var(--ink);
+    }
+
+    /* 4 Feature Cards */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px 24px 22px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--indigo-border);
+    }
+
+    .feature-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+    .fi-emerald { background: var(--emerald-soft); color: var(--emerald); border: 1px solid var(--emerald-border); }
+    .fi-indigo { background: var(--indigo-soft); color: var(--indigo); border: 1px solid var(--indigo-border); }
+    .fi-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid var(--amber-border); }
+    .fi-rose { background: #fff1f2; color: #e11d48; border: 1px solid #fecdd3; }
+
+    .feature-card h3 {
+      font-size: 16.5px;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      margin: 0 0 8px;
+      color: var(--ink);
+    }
+
+    .feature-card p {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin: 0;
+      line-height: 1.65;
+    }
+
+    /* Support & Contact Card */
+    .support-card {
+      margin-top: 28px;
+      background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px 28px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .support-copy h2 {
+      font-size: 19px;
+      font-weight: 800;
+      margin: 0 0 6px;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .support-copy p {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin: 0;
+      max-width: 580px;
+    }
+
+    .support-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      color: var(--ink);
+      border: 1px solid var(--border-slate);
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 11px;
+      text-decoration: none;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .btn-outline:hover {
+      border-color: var(--indigo);
+      background: var(--indigo-soft);
+      color: var(--indigo);
+      text-decoration: none;
+    }
+
+    /* Privacy Policy Container (Preserves 100% visibility for automated & human reviewers) */
+    .privacy-container {
+      margin-top: 40px;
+      background: #ffffff;
+      border: 1px solid var(--border-slate);
+      border-radius: 22px;
+      padding: 36px 40px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .privacy-header {
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+
     .badge {
       display: inline-block;
       background: #ecfdf5;
@@ -59,7 +498,68 @@
       padding: 4px 12px;
       margin-bottom: 14px;
     }
-    .meta { font-size: 13px; color: #64748b; margin-bottom: 22px; }
+
+    .lang-nav {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+    .lang-nav a {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #4f46e5;
+      background: #eef2ff;
+      border: 1px solid #c7d2fe;
+      padding: 5px 13px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+    .lang-nav a:hover {
+      background: #e0e7ff;
+      text-decoration: none;
+    }
+
+    .privacy-section {
+      padding: 16px 18px;
+      border-radius: 14px;
+      border: 1px solid transparent;
+      transition: background 0.2s ease, border-color 0.2s ease;
+      scroll-margin-top: 84px;
+    }
+    .privacy-section.lang-highlight {
+      background: #fcfdff;
+      border-color: #dbeafe;
+    }
+
+    .privacy-container h1 {
+      font-size: 24px;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+      color: #0f172a;
+    }
+    .privacy-container h2 {
+      font-size: 17px;
+      margin: 24px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #f1f5f9;
+      color: #0f172a;
+    }
+    .privacy-container p,
+    .privacy-container li {
+      font-size: 14.5px;
+      color: #334155;
+      line-height: 1.7;
+    }
+    .privacy-container ul { padding-left: 20px; }
+    .privacy-container code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+      word-break: break-word;
+    }
+    .meta { font-size: 13px; color: #64748b; margin-bottom: 20px; }
     .box {
       background: #eef2ff;
       border: 1px solid #c7d2fe;
@@ -69,90 +569,574 @@
       color: #312e81;
       margin: 16px 0;
     }
-    hr { border: none; border-top: 2px dashed #e2e8f0; margin: 40px 0; }
-    @media (max-width: 600px) { .container { padding: 24px 20px; } }
+    .privacy-container hr {
+      border: none;
+      border-top: 2px dashed #e2e8f0;
+      margin: 28px 0;
+    }
+
+    /* Footer */
+    footer {
+      max-width: 1020px;
+      margin: 34px auto 0;
+      padding: 22px 20px 0;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .footer-links a { color: var(--ink-muted); font-weight: 600; }
+    .footer-links a:hover { color: var(--indigo); }
+
+    @media (max-width: 820px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 28px 24px;
+        gap: 24px;
+      }
+      .hero h1 { font-size: 26px; }
+      .features-grid { grid-template-columns: 1fr; }
+      .privacy-container { padding: 24px 18px; }
+      .privacy-section { padding: 12px 10px; }
+      .nav-links { display: none; }
+    }
   </style>
 </head>
-<body>
-  <main class="container">
-    <span class="badge">100% Local Processing · Zero Server Storage · Optional Site Permissions</span>
-    <nav class="lang-nav">
-      <a href="#ko">🇰🇷 한국어</a>
-      <a href="#en">🇺🇸 English</a>
-      <a href="#ja">🇯🇵 日本語</a>
-    </nav>
+<body id="top">
+  <!-- Sticky Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 64 64" fill="none">
+            <circle cx="18" cy="18" r="9" fill="#F4C892" stroke="#6B4423" stroke-width="3"/>
+            <circle cx="46" cy="18" r="9" fill="#F4C892" stroke="#6B4423" stroke-width="3"/>
+            <circle cx="32" cy="34" r="20" fill="#FDE6C4" stroke="#6B4423" stroke-width="3"/>
+            <circle cx="25" cy="31" r="2.6" fill="#3B2314"/>
+            <circle cx="39" cy="31" r="2.6" fill="#3B2314"/>
+            <ellipse cx="32" cy="38" rx="6.5" ry="4.5" fill="#FFFDF8"/>
+            <circle cx="32" cy="36.5" r="2" fill="#6B4423"/>
+            <rect x="20" y="44" width="24" height="14" rx="3.5" fill="#4F46E5"/>
+            <polygon points="38,44 44,44 44,50" fill="#FEF3C7"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">결제까기 (PayPeel)</span>
+          <span class="brand-by">by FireDuo</span>
+        </span>
+      </a>
 
-    <section id="ko">
-      <h1>결제까기 (PayPeel) 개인정보처리방침</h1>
-      <p class="meta">시행일: 2026년 12월 29일 · 통합판 v1.0.0</p>
+      <div class="top-actions">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#features" data-i18n="navFeatures">주요 기능</a>
+          <a href="#support" data-i18n="navSupport">고객 지원</a>
+          <a href="#privacy" data-i18n="navPrivacy">개인정보처리방침</a>
+        </nav>
 
-      <div class="box">
-        <strong>핵심 요약:</strong> 결제까기(PayPeel)는 사용자의 주문내역, 배송지, 수령인, 결제카드 정보 등 어떠한 개인정보도 외부 서버로 전송하거나 수집하지 않습니다. 모든 데이터는 사용자의 브라우저 내부(로컬 <code>IndexedDB</code> 및 <code>chrome.storage.local</code>)에만 저장됩니다.
+        <div class="lang-switcher" role="tablist" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="ko" role="tab" aria-selected="true">한국어</button>
+          <button type="button" class="lang-btn" data-lang="en" role="tab" aria-selected="false">English</button>
+          <button type="button" class="lang-btn" data-lang="ja" role="tab" aria-selected="false">日本語</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <!-- Hero Showcase -->
+    <section class="hero" aria-label="Product overview">
+      <div>
+        <div class="hero-eyebrow">
+          <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+          <span data-i18n="heroBadge">100% 로컬 처리 · 서버 없음 · Manifest V3</span>
+        </div>
+
+        <h1 data-i18n="heroTitle">카드 명세서 속 '쿠팡·아마존' 합산 결제, 1초 만에 까보세요.</h1>
+
+        <p class="hero-sub" data-i18n="heroSub">
+          결제까기(PayPeel)는 외부 서버 없이 내 브라우저 안에서만 주문내역을 정리해 주는 프라이버시 우선 쇼핑 가계부입니다. 가족 배송지·결제카드 분리부터 카드 명세서 CSV 대조, 엑셀·YNAB·Monarch·MoneyForward 내보내기까지 한 번에 끝내세요.
+        </p>
+
+        <div class="store-buttons">
+          <a
+            class="btn-primary"
+            href="https://chromewebstore.google.com/detail/lkkdakdilafipdapjbondchhedkkommk"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="2"/>
+              <circle cx="12" cy="12" r="3.6" fill="currentColor"/>
+              <path d="M12 8.4H20.8M8.8 13.8L4.4 6.2M15.2 13.8L10.8 21.3" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+            </svg>
+            <span data-i18n="ctaChrome">Chrome 웹 스토어에서 설치</span>
+          </a>
+
+          <span class="store-pill-soon" aria-label="Naver Whale Store Coming Soon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 13.5C4 9.5 7.5 6.5 12 6.5C16.2 6.5 19.5 9.2 19.8 13C20 15.8 17.5 18 14.5 18H8.5C6 18 4 16 4 13.5Z" stroke="#0f766e" stroke-width="1.9"/>
+              <circle cx="15" cy="11.5" r="1.1" fill="#0f766e"/>
+            </svg>
+            <span data-i18n="storeWhale">Naver Whale Store</span>
+            <span class="soon-tag" data-i18n="badgeSoon">심사 중</span>
+          </span>
+
+          <span class="store-pill-soon" aria-label="Apple App Store Safari Coming Soon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" stroke="#334155" stroke-width="1.9"/>
+              <polygon points="15.8,8.2 13.4,13.4 8.2,15.8 10.6,10.6" fill="#4f46e5"/>
+            </svg>
+            <span data-i18n="storeApple">Apple App Store (iOS/macOS Safari)</span>
+            <span class="soon-tag" data-i18n="badgeSoon">심사 중</span>
+          </span>
+        </div>
+
+        <div class="retailer-strip">
+          <span class="retailer-strip-label" data-i18n="supportedLabel">지원 스토어</span>
+          <span class="retailer-chip">Coupang</span>
+          <span class="retailer-chip">Naver Pay</span>
+          <span class="retailer-chip">Market Kurly</span>
+          <span class="retailer-chip">Amazon US · UK · JP</span>
+          <span class="retailer-chip">Target</span>
+          <span class="retailer-chip">Walmart</span>
+          <span class="retailer-chip">Costco</span>
+          <span class="retailer-chip">Instacart</span>
+        </div>
       </div>
 
-      <h2>1. 처리하는 데이터 항목 및 처리 목적</h2>
-      <p>본 확장 프로그램은 사용자가 직접 <strong>"원클릭 수집 / 동기화"</strong> 버튼을 클릭하고 해당 쇼핑몰 사이트 접근 권한을 명시적으로 허용한 경우에 한하여, 사용자가 로그인한 주문내역 페이지에서 다음 데이터를 로컬로 읽어 개인 가계부 대시보드를 구성합니다.</p>
-      <ul>
-        <li>주문 일시, 주문번호, 상품명, 수량, 가격, 할인·취소·반품 상태 (카테고리별 소비 통계 및 CSV 내보내기 목적)</li>
-        <li>배송지 우편번호·기본주소 및 마스킹된 수령인 표기 (가족 공용계정 배송지별 분리 목적)</li>
-        <li>결제수단명, 마스킹된 카드번호, 카드 승인번호, 실결제 금액 (결제카드별 집계 및 카드 명세서 대조 목적)</li>
-      </ul>
+      <!-- Inline SVG Mascot: S-1 Squishy Bear Holding a Peeled Credit Card -->
+      <div class="mascot-stage">
+        <svg class="mascot-svg" viewBox="0 0 240 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PayPeel squishy bear mascot holding a peeled credit card">
+          <defs>
+            <linearGradient id="bearBodyGrad" x1="120" y1="44" x2="120" y2="188" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFF0D6"/>
+              <stop offset="55%" stop-color="#FBE0B8"/>
+              <stop offset="100%" stop-color="#F2C892"/>
+            </linearGradient>
+            <linearGradient id="earGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#F9D9AA"/>
+              <stop offset="100%" stop-color="#ECC086"/>
+            </linearGradient>
+            <linearGradient id="cardGrad" x1="56" y1="126" x2="182" y2="196" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#4F46E5"/>
+              <stop offset="55%" stop-color="#6366F1"/>
+              <stop offset="100%" stop-color="#4338CA"/>
+            </linearGradient>
+            <linearGradient id="peelFlapGrad" x1="148" y1="126" x2="176" y2="156" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#E0E7FF"/>
+              <stop offset="100%" stop-color="#A5B4FC"/>
+            </linearGradient>
+            <filter id="softShadow" x="-15%" y="-15%" width="130%" height="135%">
+              <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#4338CA" flood-opacity="0.18"/>
+            </filter>
+          </defs>
 
-      <h2>2. 선택적 사이트 권한 (<code>optional_host_permissions</code>)</h2>
-      <p>설치 시 어떠한 웹사이트 접근 권한도 요구하지 않습니다. 사용자가 선택한 쇼핑몰에 대해서만 수집 시점에 권한을 요청합니다:</p>
-      <ul>
-        <li>한국: <code>https://mc.coupang.com/*</code> (쿠팡), <code>https://orders.pay.naver.com/*</code>, <code>https://new-m.pay.naver.com/*</code> (네이버페이), <code>https://www.kurly.com/*</code> (마켓컬리)</li>
-        <li>글로벌: <code>https://www.amazon.com/*</code>, <code>https://www.amazon.co.uk/*</code>, <code>https://www.amazon.co.jp/*</code>, <code>https://www.target.com/*</code>, <code>https://www.walmart.com/*</code>, <code>https://www.costco.com/*</code>, <code>https://www.instacart.com/*</code></li>
-      </ul>
+          <!-- Soft Decorative Sparkles -->
+          <path d="M36 52 L39 44 L42 52 L50 55 L42 58 L39 66 L36 58 L28 55 Z" fill="#F59E0B" opacity="0.85"/>
+          <path d="M202 42 L204.2 36 L206.4 42 L212.4 44.2 L206.4 46.4 L204.2 52.4 L202 46.4 L196 44.2 Z" fill="#6366F1" opacity="0.8"/>
+          <circle cx="204" cy="96" r="4" fill="#FBBF24" opacity="0.7"/>
+          <circle cx="34" cy="112" r="3.5" fill="#A5B4FC" opacity="0.8"/>
 
-      <h2>3. 기타 권한 및 외부 전송 여부</h2>
-      <ul>
-        <li><code>storage</code>: 국가 프리셋, UI 언어, 동기화 상태 등 환경설정을 로컬에 저장합니다.</li>
-        <li><code>scripting</code>: 사용자가 동기화를 실행할 때 허용된 주문내역 탭에 번들된 로컬 수집 스크립트를 연결합니다.</li>
-        <li><strong>외부 서버 전송·추적기 없음:</strong> 개발자 또는 제3자 서버로 어떠한 데이터도 전송하지 않으며, 분석 스크립트·광고 SDK·원격 코드를 일절 포함하지 않습니다.</li>
-        <li><strong>사용자 주도 내보내기:</strong> CSV(엑셀·YNAB·Monarch), JSON 백업, AI 분석 프롬프트 복사는 사용자가 직접 클릭할 때만 기기 내에서 실행됩니다.</li>
-      </ul>
+          <!-- Ground Shadow -->
+          <ellipse cx="120" cy="203" rx="68" ry="10" fill="#CBD5E1" opacity="0.45"/>
 
-      <h2>4. 데이터 보관 및 삭제 · 제3자 고지</h2>
-      <p>대시보드 내 <strong>[배송지·카드 설정 → 로컬 데이터 초기화]</strong> 또는 확장 프로그램 제거 시 모든 로컬 데이터가 즉시 완전히 삭제됩니다. 결제까기(PayPeel)는 독립적인 개인 가계부 도구이며 쿠팡·네이버·컬리·아마존 등 어떠한 쇼핑몰과도 제휴·승인 관계가 없습니다.</p>
+          <!-- Squishy Bear Ears -->
+          <circle cx="72" cy="54" r="22" fill="url(#earGrad)" stroke="#6B4423" stroke-width="3.5"/>
+          <circle cx="72" cy="55" r="11.5" fill="#FBCFE8"/>
+          <circle cx="168" cy="54" r="22" fill="url(#earGrad)" stroke="#6B4423" stroke-width="3.5"/>
+          <circle cx="168" cy="55" r="11.5" fill="#FBCFE8"/>
 
-      <h2>5. 문의처</h2>
-      <p>이메일: <a href="mailto:song.heee.1@gmail.com"><strong>song.heee.1@gmail.com</strong></a></p>
+          <!-- Squishy Mochi Bear Head + Plump Body -->
+          <path d="M52 108 C52 64 80 42 120 42 C160 42 188 64 188 108 C188 122 184 132 180 140 C186 150 189 162 184 176 C177 194 152 199 120 199 C88 199 63 194 56 176 C51 162 54 150 60 140 C56 132 52 122 52 108 Z"
+                fill="url(#bearBodyGrad)" stroke="#6B4423" stroke-width="3.5" stroke-linejoin="round"/>
+
+          <!-- Forehead Soft Highlight -->
+          <ellipse cx="102" cy="61" rx="16" ry="6" transform="rotate(-14 102 61)" fill="#FFFFFF" opacity="0.5"/>
+
+          <!-- Cute Rosy Cheeks -->
+          <ellipse cx="77" cy="108" rx="11" ry="6.5" fill="#FDA4AF" opacity="0.68"/>
+          <ellipse cx="163" cy="108" rx="11" ry="6.5" fill="#FDA4AF" opacity="0.68"/>
+
+          <!-- Shiny Eyes -->
+          <circle cx="94" cy="95" r="5.6" fill="#3B2314"/>
+          <circle cx="92.2" cy="93.2" r="2" fill="#FFFFFF"/>
+          <circle cx="146" cy="95" r="5.6" fill="#3B2314"/>
+          <circle cx="144.2" cy="93.2" r="2" fill="#FFFFFF"/>
+
+          <!-- Cream Muzzle, Button Nose & Happy Smile -->
+          <ellipse cx="120" cy="110" rx="19" ry="13.5" fill="#FFFDF8"/>
+          <ellipse cx="120" cy="104.5" rx="5.5" ry="3.8" fill="#6B4423"/>
+          <path d="M111.5 112.5 Q116 118 120 113 Q124 118 128.5 112.5" stroke="#6B4423" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+          <!-- Peeled Credit Card Held by Bear -->
+          <g filter="url(#softShadow)">
+            <!-- Underneath Receipt Peek (Visible where card corner peels!) -->
+            <rect x="132" y="124" width="52" height="44" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8"/>
+            <rect x="148" y="131" width="24" height="4" rx="2" fill="#10B981"/>
+            <rect x="145" y="139" width="29" height="3.5" rx="1.75" fill="#F59E0B"/>
+            <rect x="150" y="146" width="22" height="3.5" rx="1.75" fill="#6366F1"/>
+            <rect x="154" y="153" width="18" height="3.5" rx="1.75" fill="#94A3B8"/>
+
+            <!-- Main Card Body with Top-Right Corner Cut Out for Peel -->
+            <path d="M68 126 H148 L184 162 V185 C184 190.5 179.5 195 174 195 H68 C62.5 195 58 190.5 58 185 V136 C58 130.5 62.5 126 68 126 Z"
+                  fill="url(#cardGrad)" stroke="#312E81" stroke-width="2.4" stroke-linejoin="round"/>
+
+            <!-- Gold EMV Chip -->
+            <rect x="72" y="142" width="21" height="15" rx="3.5" fill="#FCD34D" stroke="#D97706" stroke-width="1.4"/>
+            <path d="M72 149.5 H93 M82.5 142 V157" stroke="#D97706" stroke-width="1.1" opacity="0.7"/>
+
+            <!-- Card Dots / Label -->
+            <circle cx="76" cy="174" r="2.3" fill="#C7D2FE"/>
+            <circle cx="84" cy="174" r="2.3" fill="#C7D2FE"/>
+            <circle cx="92" cy="174" r="2.3" fill="#C7D2FE"/>
+            <circle cx="100" cy="174" r="2.3" fill="#C7D2FE"/>
+            <rect x="110" y="171.5" width="32" height="5" rx="2.5" fill="#E0E7FF" opacity="0.9"/>
+            <rect x="73" y="182" width="44" height="3.5" rx="1.75" fill="#A5B4FC" opacity="0.75"/>
+
+            <!-- Curled-Back Peeled Corner Flap -->
+            <path d="M148 126 L184 162 L156 162 C151.5 162 148 158.5 148 154 Z"
+                  fill="url(#peelFlapGrad)" stroke="#312E81" stroke-width="2.2" stroke-linejoin="round"/>
+          </g>
+
+          <!-- Chubby Squishy Bear Paws Hugging the Card -->
+          <ellipse cx="60" cy="158" rx="13" ry="11" transform="rotate(-18 60 158)" fill="#F9D9AA" stroke="#6B4423" stroke-width="3.2"/>
+          <ellipse cx="182" cy="170" rx="13" ry="10.5" transform="rotate(16 182 170)" fill="#F9D9AA" stroke="#6B4423" stroke-width="3.2"/>
+        </svg>
+
+        <div class="mascot-caption">
+          <span data-i18n="mascotAmount">💳 ₩84,200</span>
+          <span class="peel-arrow">→</span>
+          <span data-i18n="mascotTag">🛒 식료품 · 🧴 생필품 즉시 분해</span>
+        </div>
+      </div>
     </section>
 
-    <hr />
-
-    <section id="en">
-      <h1>PayPeel — Privacy Policy</h1>
-      <p class="meta">Effective Date: December 29, 2026 · Unified Edition v1.0.0</p>
-
-      <div class="box">
-        <strong>Summary:</strong> PayPeel processes 100% of your shopping order data locally inside your browser (<code>IndexedDB</code> and <code>chrome.storage.local</code>). We do <strong>not</strong> operate any backend servers and never collect, transmit, store, or sell your personal or financial information.
+    <!-- 4 Feature Cards -->
+    <section id="features" aria-label="Core Features">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker" data-i18n="featuresKicker">WHY PAYPEEL</div>
+          <h2 class="section-title" data-i18n="featuresHeading">개인정보 걱정 없이, 쇼핑 지출을 한눈에</h2>
+        </div>
       </div>
 
-      <ul>
-        <li><strong>Zero Install-Time Site Permissions:</strong> All supported retailer domains (Amazon US/UK/JP, Target, Walmart, Costco, Instacart, Coupang, Naver Pay, Market Kurly) are declared strictly under <code>optional_host_permissions</code>. Site access is requested only when you explicitly click Sync for that specific retailer.</li>
-        <li><strong>Permissions Used:</strong> <code>storage</code> saves your country preset, language, and sync status locally; <code>scripting</code> injects bundled local collector scripts into your active order-history tab only upon your click.</li>
-        <li><strong>No Trackers, Ads, or Remote Code:</strong> Zero third-party analytics, zero ads, and zero remotely hosted code (fully Manifest V3 compliant).</li>
-        <li><strong>Exports Under Your Control:</strong> Orders/Items CSV, YNAB CSV, Monarch Money CSV, JSON backups, and AI prompt copies are generated locally only when you trigger them.</li>
-        <li><strong>Data Deletion:</strong> Delete all data anytime via <em>Addresses &amp; Cards → Clear Local Data</em> or by uninstalling the extension.</li>
-        <li><strong>Independent Tool:</strong> PayPeel is an independent personal budgeting utility and is not affiliated with or endorsed by Amazon, Coupang, Naver, Kurly, Target, Walmart, Costco, or Instacart.</li>
-        <li><strong>Contact:</strong> <a href="mailto:song.heee.1@gmail.com"><strong>song.heee.1@gmail.com</strong></a></li>
-      </ul>
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon fi-emerald" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3L5 6V11.5C5 16.2 8 20.1 12 21.5C16 20.1 19 16.2 19 11.5V6L12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M9.2 12.2L11.2 14.2L15.2 9.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 data-i18n="f1Title">100% 로컬 IndexedDB 저장</h3>
+          <p data-i18n="f1Desc">외부 서버·계정 로그인·추적기·광고가 전혀 없습니다. 모든 주문내역은 내 브라우저의 로컬 IndexedDB와 chrome.storage.local에만 저장되며, 동기화를 누른 쇼핑몰에만 선택적 권한을 요청합니다.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon fi-indigo" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+              <path d="M3.5 12H20.5M12 3C14.5 5.6 15.8 8.7 15.8 12C15.8 15.3 14.5 18.4 12 21C9.5 18.4 8.2 15.3 8.2 12C8.2 8.7 9.5 5.6 12 3Z" stroke="currentColor" stroke-width="1.8"/>
+            </svg>
+          </div>
+          <h3 data-i18n="f2Title">국가 자동 프리셋 (KR · US · UK · JP)</h3>
+          <p data-i18n="f2Desc">브라우저 언어와 지역에 맞춰 한국(쿠팡·네이버페이·마켓컬리), 미국(Amazon·Target·Walmart·Costco·Instacart), 영국(Amazon UK), 일본(Amazon JP) 프리셋과 통화·카테고리를 자동 설정합니다.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon fi-amber" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="2"/>
+              <path d="M3 10H21M7 15H11M15 15H17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 data-i18n="f3Title">가족 배송지·카드 분리 &amp; 명세서 CSV 대조</h3>
+          <p data-i18n="f3Desc">가족 공용 계정도 배송지·수령인·결제카드별로 깔끔하게 분리 집계합니다. 카드사 이용내역 CSV를 올리면 '쿠팡/아마존 합산 청구액'이 실제 어떤 상품 주문인지 자동으로 매칭해 줍니다.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon fi-rose" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3V14M12 14L8 10M12 14L16 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M4 16V18C4 19.1 4.9 20 6 20H18C19.1 20 20 19.1 20 18V16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 data-i18n="f4Title">원클릭 Excel·YNAB·Monarch·MoneyForward CSV &amp; AI 코치</h3>
+          <p data-i18n="f4Desc">엑셀 품목별 CSV, YNAB, Monarch Money, MoneyForward 호환 CSV와 JSON 백업을 원클릭으로 생성하고, 소비 패턴을 진단하는 AI 가계부 코치 프롬프트도 복사할 수 있습니다.</p>
+        </article>
+      </div>
     </section>
 
-    <hr />
+    <!-- Support & Contact Section -->
+    <section id="support" class="support-card" aria-label="Support and Contact">
+      <div class="support-copy">
+        <h2 data-i18n="supportTitle">지원 및 문의 · FireDuo Support</h2>
+        <p data-i18n="supportDesc">
+          버그 제보, 신규 쇼핑몰 지원 요청, 데이터 관리 문의가 있으시면 언제든 이메일로 연락해 주세요. 로컬 데이터는 대시보드의 [배송지·카드 설정 → 로컬 데이터 초기화]에서 언제든 즉시 삭제할 수 있습니다.
+        </p>
+      </div>
+      <div class="support-actions">
+        <a class="btn-outline" href="mailto:song.heee.1@gmail.com">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="2"/>
+            <path d="M4 7L12 13L20 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>song.heee.1@gmail.com</span>
+        </a>
+        <a class="btn-outline" href="#privacy" data-i18n="supportPrivacyBtn">개인정보처리방침 보기 ↓</a>
+      </div>
+    </section>
 
-    <section id="ja">
-      <h1>PayPeel — プライバシーポリシー</h1>
-      <p class="meta">施行日: 2026年12月29日 · Unified Edition v1.0.0</p>
-      <ul>
-        <li><strong>100% ローカル処理:</strong> PayPeel は注文履歴・配送先・決済カード情報を外部サーバーへ一切送信しません。すべてのデータはユーザーのブラウザ内（<code>IndexedDB</code> / <code>chrome.storage.local</code>）にのみ保存されます。</li>
-        <li><strong>選択的サイト権限:</strong> Amazon（JP/US/UK）および各通販サイトの権限は <code>optional_host_permissions</code> として定義されており、ユーザーが同期ボタンを押したストアにのみ権限を要求します。</li>
-        <li><strong>データ削除:</strong> ダッシュボードの「設定 → ローカルデータを初期化」または拡張機能の削除により、いつでも全データを完全消去できます。</li>
-        <li><strong>お問い合わせ:</strong> <a href="mailto:song.heee.1@gmail.com"><strong>song.heee.1@gmail.com</strong></a></li>
-      </ul>
+    <!-- Full Embedded Privacy Policy (All KO / EN / JA sections visibly rendered without clicks) -->
+    <section id="privacy" class="privacy-container" aria-label="Privacy Policy">
+      <div class="privacy-header">
+        <span class="badge">100% Local Processing · Zero Server Storage · Optional Site Permissions</span>
+        <nav class="lang-nav" aria-label="Privacy Policy Languages">
+          <a href="#ko">🇰🇷 한국어</a>
+          <a href="#en">🇺🇸 English</a>
+          <a href="#ja">🇯🇵 日本語</a>
+        </nav>
+      </div>
+
+      <section id="ko" class="privacy-section">
+        <h1>결제까기 (PayPeel) 개인정보처리방침</h1>
+        <p class="meta">시행일: 2026년 12월 29일 · 통합판 v1.0.0</p>
+
+        <div class="box">
+          <strong>핵심 요약:</strong> 결제까기(PayPeel)는 사용자의 주문내역, 배송지, 수령인, 결제카드 정보 등 어떠한 개인정보도 외부 서버로 전송하거나 수집하지 않습니다. 모든 데이터는 사용자의 브라우저 내부(로컬 <code>IndexedDB</code> 및 <code>chrome.storage.local</code>)에만 저장됩니다.
+        </div>
+
+        <h2>1. 처리하는 데이터 항목 및 처리 목적</h2>
+        <p>본 확장 프로그램은 사용자가 직접 <strong>"원클릭 수집 / 동기화"</strong> 버튼을 클릭하고 해당 쇼핑몰 사이트 접근 권한을 명시적으로 허용한 경우에 한하여, 사용자가 로그인한 주문내역 페이지에서 다음 데이터를 로컬로 읽어 개인 가계부 대시보드를 구성합니다.</p>
+        <ul>
+          <li>주문 일시, 주문번호, 상품명, 수량, 가격, 할인·취소·반품 상태 (카테고리별 소비 통계 및 CSV 내보내기 목적)</li>
+          <li>배송지 우편번호·기본주소 및 마스킹된 수령인 표기 (가족 공용계정 배송지별 분리 목적)</li>
+          <li>결제수단명, 마스킹된 카드번호, 카드 승인번호, 실결제 금액 (결제카드별 집계 및 카드 명세서 대조 목적)</li>
+        </ul>
+
+        <h2>2. 선택적 사이트 권한 (<code>optional_host_permissions</code>)</h2>
+        <p>설치 시 어떠한 웹사이트 접근 권한도 요구하지 않습니다. 사용자가 선택한 쇼핑몰에 대해서만 수집 시점에 권한을 요청합니다:</p>
+        <ul>
+          <li>한국: <code>https://mc.coupang.com/*</code> (쿠팡), <code>https://orders.pay.naver.com/*</code>, <code>https://new-m.pay.naver.com/*</code> (네이버페이), <code>https://www.kurly.com/*</code> (마켓컬리)</li>
+          <li>글로벌: <code>https://www.amazon.com/*</code>, <code>https://www.amazon.co.uk/*</code>, <code>https://www.amazon.co.jp/*</code>, <code>https://www.target.com/*</code>, <code>https://www.walmart.com/*</code>, <code>https://www.costco.com/*</code>, <code>https://www.instacart.com/*</code></li>
+        </ul>
+
+        <h2>3. 기타 권한 및 외부 전송 여부</h2>
+        <ul>
+          <li><code>storage</code>: 국가 프리셋, UI 언어, 동기화 상태 등 환경설정을 로컬에 저장합니다.</li>
+          <li><code>scripting</code>: 사용자가 동기화를 실행할 때 허용된 주문내역 탭에 번들된 로컬 수집 스크립트를 연결합니다.</li>
+          <li><strong>외부 서버 전송·추적기 없음:</strong> 개발자 또는 제3자 서버로 어떠한 데이터도 전송하지 않으며, 분석 스크립트·광고 SDK·원격 코드를 일절 포함하지 않습니다.</li>
+          <li><strong>사용자 주도 내보내기:</strong> CSV(엑셀·YNAB·Monarch), JSON 백업, AI 분석 프롬프트 복사는 사용자가 직접 클릭할 때만 기기 내에서 실행됩니다.</li>
+        </ul>
+
+        <h2>4. 데이터 보관 및 삭제 · 제3자 고지</h2>
+        <p>대시보드 내 <strong>[배송지·카드 설정 → 로컬 데이터 초기화]</strong> 또는 확장 프로그램 제거 시 모든 로컬 데이터가 즉시 완전히 삭제됩니다. 결제까기(PayPeel)는 독립적인 개인 가계부 도구이며 쿠팡·네이버·컬리·아마존 등 어떠한 쇼핑몰과도 제휴·승인 관계가 없습니다.</p>
+
+        <h2>5. 문의처</h2>
+        <p>이메일: <a href="mailto:song.heee.1@gmail.com"><strong>song.heee.1@gmail.com</strong></a></p>
+      </section>
+
+      <hr />
+
+      <section id="en" class="privacy-section">
+        <h1>PayPeel — Privacy Policy</h1>
+        <p class="meta">Effective Date: December 29, 2026 · Unified Edition v1.0.0</p>
+
+        <div class="box">
+          <strong>Summary:</strong> PayPeel processes 100% of your shopping order data locally inside your browser (<code>IndexedDB</code> and <code>chrome.storage.local</code>). We do <strong>not</strong> operate any backend servers and never collect, transmit, store, or sell your personal or financial information.
+        </div>
+
+        <ul>
+          <li><strong>Zero Install-Time Site Permissions:</strong> All supported retailer domains (Amazon US/UK/JP, Target, Walmart, Costco, Instacart, Coupang, Naver Pay, Market Kurly) are declared strictly under <code>optional_host_permissions</code>. Site access is requested only when you explicitly click Sync for that specific retailer.</li>
+          <li><strong>Permissions Used:</strong> <code>storage</code> saves your country preset, language, and sync status locally; <code>scripting</code> injects bundled local collector scripts into your active order-history tab only upon your click.</li>
+          <li><strong>No Trackers, Ads, or Remote Code:</strong> Zero third-party analytics, zero ads, and zero remotely hosted code (fully Manifest V3 compliant).</li>
+          <li><strong>Exports Under Your Control:</strong> Orders/Items CSV, YNAB CSV, Monarch Money CSV, JSON backups, and AI prompt copies are generated locally only when you trigger them.</li>
+          <li><strong>Data Deletion:</strong> Delete all data anytime via <em>Addresses &amp; Cards → Clear Local Data</em> or by uninstalling the extension.</li>
+          <li><strong>Independent Tool:</strong> PayPeel is an independent personal budgeting utility and is not affiliated with or endorsed by Amazon, Coupang, Naver, Kurly, Target, Walmart, Costco, or Instacart.</li>
+          <li><strong>Contact:</strong> <a href="mailto:song.heee.1@gmail.com"><strong>song.heee.1@gmail.com</strong></a></li>
+        </ul>
+      </section>
+
+      <hr />
+
+      <section id="ja" class="privacy-section">
+        <h1>PayPeel — プライバシーポリシー</h1>
+        <p class="meta">施行日: 2026年12月29日 · Unified Edition v1.0.0</p>
+        <ul>
+          <li><strong>100% ローカル処理:</strong> PayPeel は注文履歴・配送先・決済カード情報を外部サーバーへ一切送信しません。すべてのデータはユーザーのブラウザ内（<code>IndexedDB</code> / <code>chrome.storage.local</code>）にのみ保存されます。</li>
+          <li><strong>選択的サイト権限:</strong> Amazon（JP/US/UK）および各通販サイトの権限は <code>optional_host_permissions</code> として定義されており、ユーザーが同期ボタンを押したストアにのみ権限を要求します。</li>
+          <li><strong>データ削除:</strong> ダッシュボードの「設定 → ローカルデータを初期化」または拡張機能の削除により、いつでも全データを完全消去できます。</li>
+          <li><strong>お問い合わせ:</strong> <a href="mailto:song.heee.1@gmail.com"><strong>song.heee.1@gmail.com</strong></a></li>
+        </ul>
+      </section>
     </section>
   </main>
+
+  <footer>
+    <div>
+      <strong>FireDuo · 결제까기 (PayPeel)</strong> — <span data-i18n="footerNote">100% 로컬 처리 독립 쇼핑 가계부 확장 프로그램</span>
+    </div>
+    <div class="footer-links">
+      <a href="#features" data-i18n="navFeatures">주요 기능</a>
+      <a href="#support" data-i18n="navSupport">고객 지원</a>
+      <a href="#privacy" data-i18n="navPrivacy">개인정보처리방침</a>
+      <a href="mailto:song.heee.1@gmail.com">song.heee.1@gmail.com</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const COPY = {
+        ko: {
+          navFeatures: '주요 기능',
+          navSupport: '고객 지원',
+          navPrivacy: '개인정보처리방침',
+          heroBadge: '100% 로컬 처리 · 서버 없음 · Manifest V3',
+          heroTitle: "카드 명세서 속 '쿠팡·아마존' 합산 결제, 1초 만에 까보세요.",
+          heroSub: '결제까기(PayPeel)는 외부 서버 없이 내 브라우저 안에서만 주문내역을 정리해 주는 프라이버시 우선 쇼핑 가계부입니다. 가족 배송지·결제카드 분리부터 카드 명세서 CSV 대조, 엑셀·YNAB·Monarch·MoneyForward 내보내기까지 한 번에 끝내세요.',
+          ctaChrome: 'Chrome 웹 스토어에서 설치',
+          storeWhale: '네이버 웨일 스토어',
+          storeApple: 'Apple App Store (iOS/macOS Safari)',
+          badgeSoon: '심사 중',
+          supportedLabel: '지원 스토어',
+          mascotAmount: '💳 ₩84,200',
+          mascotTag: '🛒 식료품 · 🧴 생필품 즉시 분해',
+          featuresKicker: 'WHY PAYPEEL',
+          featuresHeading: '개인정보 걱정 없이, 쇼핑 지출을 한눈에',
+          f1Title: '100% 로컬 IndexedDB 저장',
+          f1Desc: '외부 서버·계정 로그인·추적기·광고가 전혀 없습니다. 모든 주문내역은 내 브라우저의 로컬 IndexedDB와 chrome.storage.local에만 저장되며, 동기화를 누른 쇼핑몰에만 선택적 권한을 요청합니다.',
+          f2Title: '국가 자동 프리셋 (KR · US · UK · JP)',
+          f2Desc: '브라우저 언어와 지역에 맞춰 한국(쿠팡·네이버페이·마켓컬리), 미국(Amazon·Target·Walmart·Costco·Instacart), 영국(Amazon UK), 일본(Amazon JP) 프리셋과 통화·카테고리를 자동 설정합니다.',
+          f3Title: '가족 배송지·카드 분리 & 명세서 CSV 대조',
+          f3Desc: "가족 공용 계정도 배송지·수령인·결제카드별로 깔끔하게 분리 집계합니다. 카드사 이용내역 CSV를 올리면 '쿠팡/아마존 합산 청구액'이 실제 어떤 상품 주문인지 자동으로 매칭해 줍니다.",
+          f4Title: '원클릭 Excel·YNAB·Monarch·MoneyForward CSV & AI 코치',
+          f4Desc: '엑셀 품목별 CSV, YNAB, Monarch Money, MoneyForward 호환 CSV와 JSON 백업을 원클릭으로 생성하고, 소비 패턴을 진단하는 AI 가계부 코치 프롬프트도 복사할 수 있습니다.',
+          supportTitle: '지원 및 문의 · FireDuo Support',
+          supportDesc: '버그 제보, 신규 쇼핑몰 지원 요청, 데이터 관리 문의가 있으시면 언제든 이메일로 연락해 주세요. 로컬 데이터는 대시보드의 [배송지·카드 설정 → 로컬 데이터 초기화]에서 언제든 즉시 삭제할 수 있습니다.',
+          supportPrivacyBtn: '개인정보처리방침 보기 ↓',
+          footerNote: '100% 로컬 처리 독립 쇼핑 가계부 확장 프로그램'
+        },
+        en: {
+          navFeatures: 'Features',
+          navSupport: 'Support',
+          navPrivacy: 'Privacy Policy',
+          heroBadge: '100% Local Processing · Zero Servers · Manifest V3',
+          heroTitle: 'Peel back cryptic card charges and see every item you actually bought.',
+          heroSub: 'PayPeel by FireDuo is a privacy-first shopping expense tracker that runs 100% inside your browser. Split shared family addresses & cards, match credit card statement CSVs, and export to Excel, YNAB, Monarch, or MoneyForward in one click.',
+          ctaChrome: 'Add to Chrome — Free',
+          storeWhale: 'Naver Whale Store',
+          storeApple: 'Apple App Store (iOS/macOS Safari)',
+          badgeSoon: 'Coming Soon',
+          supportedLabel: 'Supported Stores',
+          mascotAmount: '💳 $84.20',
+          mascotTag: '🛒 Groceries · 🧴 Essentials Itemized',
+          featuresKicker: 'WHY PAYPEEL',
+          featuresHeading: 'Clear shopping insights with zero cloud exposure',
+          f1Title: '100% Local IndexedDB Storage',
+          f1Desc: 'Zero backend servers, zero logins, zero trackers, and zero ads. Every order stays strictly inside your browser (IndexedDB & chrome.storage.local), requesting optional site permission only for stores you choose to sync.',
+          f2Title: 'Country Auto-Preset (KR / US / UK / JP)',
+          f2Desc: 'Automatically configures currency, categories, and retailer presets for KR (Coupang, Naver Pay, Market Kurly), US (Amazon, Target, Walmart, Costco, Instacart), UK (Amazon UK), and JP (Amazon JP).',
+          f3Title: 'Family Address & Card Split + Statement CSV Matcher',
+          f3Desc: 'Separate shared household accounts by shipping address, recipient, and payment card. Drop in your credit card statement CSV to automatically match lump-sum retailer charges to actual itemized orders.',
+          f4Title: '1-Click Excel / YNAB / Monarch / MoneyForward CSV & AI Coach',
+          f4Desc: 'Export itemized Excel spreadsheets, YNAB, Monarch Money, and MoneyForward-ready CSVs or JSON backups in one click, and copy tailored AI spending coach prompts generated locally on your device.',
+          supportTitle: 'Support & Contact · FireDuo',
+          supportDesc: 'Have a bug report, retailer request, or question? Reach out anytime by email. You can also erase all local data instantly via Addresses & Cards → Clear Local Data in the dashboard.',
+          supportPrivacyBtn: 'Read Privacy Policy ↓',
+          footerNote: 'Independent 100% local shopping expense tracker'
+        },
+        ja: {
+          navFeatures: '主な機能',
+          navSupport: 'サポート',
+          navPrivacy: 'プライバシーポリシー',
+          heroBadge: '100% ローカル処理 · サーバー不要 · Manifest V3',
+          heroTitle: 'カード明細の「Amazon・通販」合算請求、何を買ったか1秒でまるわかり。',
+          heroSub: 'PayPeel（ペイピール）は外部サーバーを一切使わず、ブラウザ内だけで注文履歴を整理できるプライバシー重視のショッピング家計簿です。家族の配送先・カード仕分け、カード明細CSV照合、Excel・MoneyForward・YNAB・Monarch出力までワンクリック。',
+          ctaChrome: 'Chrome ウェブストアで追加',
+          storeWhale: 'Naver Whale Store',
+          storeApple: 'Apple App Store (iOS/macOS Safari)',
+          badgeSoon: '審査中',
+          supportedLabel: '対応ストア',
+          mascotAmount: '💳 ¥8,420',
+          mascotTag: '🛒 食料品 · 🧴 日用品を即座に分解',
+          featuresKicker: 'WHY PAYPEEL',
+          featuresHeading: 'プライバシーを守りながら、ネット通販の支出をすっきり可視化',
+          f1Title: '100% ローカル IndexedDB 保存',
+          f1Desc: '外部サーバー・アカウント登録・トラッカー・広告は一切ありません。すべての注文データはブラウザ内（IndexedDB / chrome.storage.local）にのみ保存され、同期するストアのみに選択的権限を要求します。',
+          f2Title: '国別オートプリセット (KR / US / UK / JP)',
+          f2Desc: 'ブラウザ言語に合わせて日本（Amazon JP）、韓国（Coupang・Naver Pay・Market Kurly）、米国（Amazon・Target・Walmart・Costco・Instacart）、英国（Amazon UK）の通貨とストア設定を自動構成します。',
+          f3Title: '家族の配送先・カード仕分け＆明細CSV照合',
+          f3Desc: '家族共用アカウントも配送先・受取人・決済カードごとに自動仕分け。クレジットカード利用明細CSVを読み込むと、合算された通販請求がどの商品の注文なのかを自動照合します。',
+          f4Title: 'ワンクリック Excel・YNAB・Monarch・MoneyForward CSV＆AIコーチ',
+          f4Desc: '商品明細CSV、Excel、MoneyForward、YNAB、Monarch Money向けCSVおよびJSONバックアップをワンクリック出力。家計見直し用のAIコーチプロンプトもローカルで生成・コピーできます。',
+          supportTitle: 'サポート・お問い合わせ · FireDuo',
+          supportDesc: '不具合報告や対応ストアのリクエスト、データ管理に関するご質問はお気軽にメールにてご連絡ください。ローカルデータはダッシュボードの「設定 → ローカルデータを初期化」からいつでも完全消去できます。',
+          supportPrivacyBtn: 'プライバシーポリシーを見る ↓',
+          footerNote: '100% ローカル処理の独立ショッピング家計簿拡張機能'
+        }
+      };
+
+      const buttons = document.querySelectorAll('.lang-btn');
+      const privacySections = {
+        ko: document.getElementById('ko'),
+        en: document.getElementById('en'),
+        ja: document.getElementById('ja')
+      };
+
+      function detectInitialLang() {
+        const params = new URLSearchParams(window.location.search);
+        const qLang = (params.get('lang') || '').toLowerCase();
+        if (COPY[qLang]) return qLang;
+
+        const hash = (window.location.hash || '').replace('#', '').toLowerCase();
+        if (COPY[hash]) return hash;
+
+        const navLang = (navigator.language || navigator.userLanguage || 'ko').toLowerCase();
+        if (navLang.startsWith('ko')) return 'ko';
+        if (navLang.startsWith('ja')) return 'ja';
+        return 'en';
+      }
+
+      function applyLang(lang) {
+        const dict = COPY[lang] || COPY.en;
+        document.documentElement.lang = lang;
+
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key]) el.textContent = dict[key];
+        });
+
+        buttons.forEach(function (btn) {
+          const active = btn.getAttribute('data-lang') === lang;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+
+        Object.keys(privacySections).forEach(function (k) {
+          if (privacySections[k]) {
+            privacySections[k].classList.toggle('lang-highlight', k === lang);
+          }
+        });
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyLang(btn.getAttribute('data-lang'));
+        });
+      });
+
+      applyLang(detectInitialLang());
+    })();
+  </script>
 </body>
 </html>
