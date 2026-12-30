@@ -488,6 +488,20 @@
       flex-shrink: 0;
     }
 
+    .status-badge.live {
+      background: #ecfdf5;
+      color: #047857;
+      border: 1px solid #a7f3d0;
+      text-decoration: none;
+    }
+    .status-badge.live:hover {
+      background: #d1fae5;
+      text-decoration: none;
+    }
+    .status-badge.live .status-dot {
+      background: #10b981;
+    }
+
     .status-dot {
       width: 6px;
       height: 6px;
@@ -920,10 +934,10 @@
         <div class="status-list">
           <div class="status-row">
             <span class="status-platform">Chrome Web Store</span>
-            <span class="status-badge">
+            <a class="status-badge live" href="https://chromewebstore.google.com/detail/lkkdakdilafipdapjbondchhedkkommk" target="_blank" rel="noopener noreferrer">
               <span class="status-dot" aria-hidden="true"></span>
-              <span data-i18n="statusReview">심사 중 · 곧 출시</span>
-            </span>
+              <span data-i18n="statusLiveInstall">출시됨 · 설치하기 ↗</span>
+            </a>
           </div>
 
           <div class="status-row">
@@ -1153,6 +1167,7 @@
           faq3Q: '정말 무료인가요? 나중에 자동 결제되진 않나요?',
           faq3A: '네, 숨은 유료 기능이나 광고 없이 무료로 편하게 쓰실 수 있어요.',
           storesHeading: '출시 스토어 및 지원 현황',
+          statusLiveInstall: '출시됨 · 설치하기 ↗',
           statusReview: '심사 중 · 곧 출시',
           retailersLabel: '지원 쇼핑몰 (8개국)',
           retailersList: '쿠팡 · 네이버페이 · 마켓컬리 · 아마존(미국·영국·일본·독일·프랑스·캐나다·호주) · 타겟 · 월마트 · 코스트코 · 인스타카트 · 알리익스프레스 · 테무 · 이베이 · 라쿠텐 · 야후쇼핑 · 테스코',
@@ -1204,6 +1219,7 @@
           faq3Q: 'Is it really free? Will I get charged later?',
           faq3A: 'Yes — it is completely free to use, with no hidden paywalls, no ads, and no surprise billing.',
           storesHeading: 'Store availability & supported sites',
+          statusLiveInstall: 'Live · Install ↗',
           statusReview: 'In Review · Launching Soon',
           retailersLabel: 'Supported stores (8 countries)',
           retailersList: 'Amazon (US · UK · JP · DE · FR · CA · AU) · Target · Walmart · Costco · Instacart · eBay · AliExpress · Temu · Tesco · Coupang · Naver Pay · Market Kurly · Rakuten · Yahoo! Shopping',
@@ -1255,6 +1271,7 @@
           faq3Q: '本当に無料ですか？あとから自動で課金されませんか？',
           faq3A: 'はい。隠れた有料プランや広告はなく、そのまま無料で安心してお使いいただけます。',
           storesHeading: '公開ストア・対応状況',
+          statusLiveInstall: '公開中 · インストール ↗',
           statusReview: '審査中 · まもなく公開',
           retailersLabel: '対応ストア（8カ国）',
           retailersList: 'Amazon（日・米・英・独・仏・加・豪）· 楽天市場 · Yahoo!ショッピング · Coupang · Naver Pay · Market Kurly · Target · Walmart · Costco · Instacart · AliExpress · Temu · eBay · Tesco',
